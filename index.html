@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      🇮🇳 Crackshash Mod - Independence Day Certificate Generator 2025
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .indian-gradient {
+          background: linear-gradient(135deg, #FF9933 0%, #FFFFFF 33%, #FFFFFF 66%, #138808 100%);
+      }
+      .flag-wave {
+          background: linear-gradient(45deg, #FF9933 25%, #FFFFFF 25%, #FFFFFF 50%, #138808 50%, #138808 75%, #FF9933 75%);
+          animation: wave 3s ease-in-out infinite;
+      }
+      @keyframes wave {
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-10px); }
+      }
+      .chakra-spin {
+          animation: spin 10s linear infinite;
+      }
+      @keyframes spin {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+      }
+      .certificate-border {
+          background:
+              linear-gradient(45deg, #FFD700 2px, transparent 2px),
+              linear-gradient(-45deg, #FFD700 2px, transparent 2px),
+              linear-gradient(90deg, #FF9933 1px, transparent 1px),
+              linear-gradient(0deg, #138808 1px, transparent 1px);
+          background-size: 20px 20px, 20px 20px, 10px 10px, 10px 10px;
+      }
+      .floating {
+          animation: float 6s ease-in-out infinite;
+      }
+      @keyframes float {
+          0% { transform: translateY(0px); }
+          50% { transform: translateY(-20px); }
+          100% { transform: translateY(0px); }
+      }
+      .glow {
+          box-shadow: 0 0 20px rgba(255, 153, 51, 0.5);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen indian-gradient font-['Inter']">
+    <!-- Greeting Screen -->
+    <div
+      id="greeting"
+      class="fixed inset-0 z-50 flex flex-col items-center justify-center text-center"
+    >
+      <div
+        class="bg-white/90 backdrop-blur-lg rounded-3xl p-12 shadow-2xl border-4 border-orange-400"
+      >
+        <div class="floating">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg"
+            alt="Indian Flag"
+            class="w-32 h-20 mx-auto mb-6 rounded-lg shadow-lg"
+          />
+        </div>
+        <h1
+          class="text-4xl font-bold text-orange-600 mb-4 font-['Playfair_Display']"
+        >
+          🇮🇳 Happy Independence Day 2025! 🇮🇳
+        </h1>
+        <p class="text-gray-700 mb-6 text-lg">
+          Celebrating 79 Years of Freedom
+        </p>
+        <button
+          id="continueBtn"
+          class="bg-gradient-to-r from-orange-500 to-green-600 text-black px-8 py-4 rounded-full font-semibold text-lg hover:from-orange-600 hover:to-green-700 transform hover:scale-105 transition-all duration-300 glow"
+        >
+          <i class="fas fa-arrow-right mr-2"></i>Continue to Certificate
+          Generator
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="hidden container mx-auto px-4 py-8">
+      <!-- Header -->
+      <header class="text-center mb-12">
+        <div class="flex items-center justify-center mb-6">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg"
+            alt="Indian Flag"
+            class="w-16 h-10 mr-4 rounded shadow-lg"
+          />
+          <h1 class="text-4xl font-bold text-white font-['Playfair_Display']">
+            Independence Day Certificate Generator
+          </h1>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg"
+            alt="Indian Flag"
+            class="w-16 h-10 ml-4 rounded shadow-lg"
+          />
+        </div>
+        <div class="bg-white/20 backdrop-blur-lg rounded-2xl p-6 inline-block">
+          <a
+            href="https://www.instagram.com/crackshash_mod?igsh=OXhzOGNibm5zeXlu"
+            target="_blank"
+            class="text-2xl font-bold text-yellow-300 hover:text-yellow-100 transition-colors"
+          >
+            <i class="fas fa-crown mr-2"></i>CRACKSHASH MOD<i
+              class="fas fa-crown ml-2"
+            ></i>
+          </a>
+          <p class="text-black mt-2">Premium Certificate Generator</p>
+        </div>
+      </header>
+
+      <!-- Certificate Form -->
+      <div class="max-w-md mx-auto mb-8">
+        <div
+          class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border-2 border-orange-300"
+        >
+          <div class="flex items-center justify-center mb-6">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/1/17/Ashoka_Chakra.svg"
+              alt="Ashoka Chakra"
+              class="w-12 h-12 chakra-spin mr-3"
+            />
+            <h2 class="text-2xl font-bold text-gray-800">
+              Generate Your Certificate
+            </h2>
+          </div>
+
+          <form id="certForm" class="space-y-4">
+            <div>
+              <label class="block text-gray-700 font-medium mb-2">
+                <i class="fas fa-user text-orange-500 mr-2"></i>Full Name
+              </label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange-400 focus:outline-none transition-colors"
+              />
+            </div>
+
+            <div>
+              <label class="block text-gray-700 font-medium mb-2">
+                <i class="fas fa-map-marker-alt text-green-600 mr-2"></i
+                >Location
+              </label>
+              <input
+                type="text"
+                id="location"
+                placeholder="Your city, state"
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-green-400 focus:outline-none transition-colors"
+              />
+            </div>
+
+            <div>
+              <label class="block text-gray-700 font-medium mb-2">
+                <i class="fab fa-instagram text-pink-500 mr-2"></i>Instagram
+                Handle
+              </label>
+              <input
+                type="text"
+                id="insta"
+                placeholder="@yourusername"
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-pink-400 focus:outline-none transition-colors"
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-gradient-to-r from-orange-500 via-white to-green-600 text-gray-800 font-bold py-4 rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300"
+            >
+              <i class="fas fa-certificate mr-2"></i>Generate Certificate
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Certificate Display -->
+      <div id="certificateSection" class="hidden">
+        <div
+          class="bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border-2 border-yellow-400 max-w-4xl mx-auto"
+        >
+          <canvas
+            id="certificateCanvas"
+            class="w-full border-4 border-yellow-400 rounded-lg shadow-lg"
+          ></canvas>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap justify-center gap-4 mt-6">
+            <button
+              id="previewBtn"
+              class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors"
+            >
+              <i class="fas fa-eye mr-2"></i>Preview Certificate
+            </button>
+            <button
+              id="downloadBtn"
+              class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition-colors"
+            >
+              <i class="fas fa-download mr-2"></i>Download PNG
+            </button>
+            <button
+              id="shareInstagramBtn"
+              class="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-6 py-3 rounded-lg font-medium transition-colors"
+            >
+              <i class="fab fa-instagram mr-2"></i>Share to Instagram Story
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <footer class="mt-16 text-center">
+        <div class="flex justify-center gap-8 mb-8">
+          <a
+            href="https://www.instagram.com/crackshash_mod?igsh=OXhzOGNibm5zeXlu"
+            target="_blank"
+            class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-4 rounded-xl font-medium hover:from-purple-600 hover:to-pink-600 transition-all transform hover:scale-105"
+          >
+            <i class="fab fa-instagram text-2xl mr-3"></i>Follow Us
+          </a>
+          <a
+            href="https://ig.me/j/Abaw3YAT28xbVo5g/"
+            target="_blank"
+            class="bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-6 py-4 rounded-xl font-medium hover:from-blue-600 hover:to-cyan-600 transition-all transform hover:scale-105"
+          >
+            <i class="fas fa-users text-2xl mr-3"></i>Join Community
+          </a>
+        </div>
+        <p class="text-white/80">
+          Powered by
+          <a
+            href="https://www.instagram.com/crackshash_mod?igsh=OXhzOGNibm5zeXlu"
+            target="_blank"
+            class="text-yellow-300 hover:text-yellow-100 font-bold"
+            >CRACKSHASH MOD</a
+          >
+          | Share this generator:
+          <span class="text-yellow-300" id="shareLink"></span>
+        </p>
+      </footer>
+    </div>
+
+    <!-- Preview Modal -->
+    <div
+      id="previewModal"
+      class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+    >
+      <div
+        class="bg-white rounded-2xl p-6 max-w-4xl w-full max-h-[90vh] overflow-auto"
+      >
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-2xl font-bold text-gray-800">Certificate Preview</h3>
+          <button
+            id="closePreview"
+            class="text-gray-500 hover:text-gray-700 text-2xl"
+          >
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="text-center">
+          <img
+            id="previewImage"
+            src=""
+            alt="Certificate Preview"
+            class="max-w-full h-auto border-4 border-yellow-400 rounded-lg shadow-lg"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Initialize
+      document.getElementById('shareLink').textContent = window.location.href;
+      let currentCertificateData = null;
+
+      // Continue button
+      document.getElementById("continueBtn").addEventListener("click", function() {
+          document.getElementById("greeting").classList.add("hidden");
+          document.getElementById("mainContent").classList.remove("hidden");
+      });
+
+      // Form submission
+      document.getElementById("certForm").addEventListener("submit", function(e) {
+          e.preventDefault();
+          const name = document.getElementById("name").value.trim();
+          const location = document.getElementById("location").value.trim();
+          const insta = document.getElementById("insta").value.trim();
+
+          if (name && location && insta) {
+              generateCertificate(name, location, insta);
+              document.getElementById("certificateSection").classList.remove("hidden");
+              document.getElementById("certificateSection").scrollIntoView({behavior: 'smooth'});
+          }
+      });
+
+      // Generate certificate number
+      function generateCertificateNumber() {
+          const random6Digit = Math.floor(100000 + Math.random() * 900000);
+          return `CSMOD-2025-${random6Digit}`;
+      }
+
+      // Generate certificate
+      function generateCertificate(name, location, insta) {
+          const canvas = document.getElementById("certificateCanvas");
+          const ctx = canvas.getContext("2d");
+
+          // Set high resolution
+          canvas.width = 1200;
+          canvas.height = 800;
+
+          // Background
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          // Tricolor border
+          const borderWidth = 20;
+          ctx.fillStyle = "#FF9933";
+          ctx.fillRect(0, 0, canvas.width, borderWidth);
+          ctx.fillStyle = "#138808";
+          ctx.fillRect(0, canvas.height - borderWidth, canvas.width, borderWidth);
+          ctx.fillRect(0, 0, borderWidth, canvas.height);
+          ctx.fillRect(canvas.width - borderWidth, 0, borderWidth, canvas.height);
+
+          // Decorative corners
+          ctx.fillStyle = "#FFD700";
+          const cornerSize = 60;
+          [
+              [0, 0], [canvas.width - cornerSize, 0],
+              [0, canvas.height - cornerSize], [canvas.width - cornerSize, canvas.height - cornerSize]
+          ].forEach(([x, y]) => {
+              ctx.fillRect(x, y, cornerSize, cornerSize);
+          });
+
+          // Certificate content
+          ctx.textAlign = "center";
+
+          // Main heading
+          ctx.font = "bold 48px Playfair Display, serif";
+          ctx.fillStyle = "#FF9933";
+          ctx.fillText("🇮🇳 Happy Independence Day 2025 🇮🇳", canvas.width / 2, 120);
+
+          // Certificate number
+          const certNumber = generateCertificateNumber();
+          ctx.font = "20px Inter, sans-serif";
+          ctx.fillStyle = "#666";
+          ctx.fillText(`Certificate No: ${certNumber}`, canvas.width / 2, 160);
+
+          // Independence anniversary
+          ctx.font = "24px Inter, sans-serif";
+          ctx.fillStyle = "#138808";
+          ctx.fillText("15 August 1947 - 15 August 2025 | 79 Years of Freedom", canvas.width / 2, 210);
+
+          // Certificate presentation
+          ctx.font = "32px Playfair Display, serif";
+          ctx.fillStyle = "#000080";
+          ctx.fillText("This Certificate is Proudly Presented to", canvas.width / 2, 280);
+
+          // Name
+          ctx.font = "bold 54px Playfair Display, serif";
+          ctx.fillStyle = "#FF9933";
+          ctx.fillText(name.toUpperCase(), canvas.width / 2, 340);
+
+          // Details
+          ctx.font = "24px Inter, sans-serif";
+          ctx.fillStyle = "#333";
+          ctx.fillText(`From: ${location}`, canvas.width / 2, 390);
+          ctx.fillText(`Instagram: ${insta}`, canvas.width / 2, 430);
+
+          // Crackshash Mod branding
+          ctx.font = "bold 36px Inter, sans-serif";
+          const gradient = ctx.createLinearGradient(0, 480, canvas.width, 480);
+          gradient.addColorStop(0, "#FFD700");
+          gradient.addColorStop(0.5, "#FF9933");
+          gradient.addColorStop(1, "#FFD700");
+          ctx.fillStyle = gradient;
+          ctx.fillText("👑 CRACKSHASH MOD COMMUNITY 👑", canvas.width / 2, 500);
+
+          // Community message
+          ctx.font = "22px Inter, sans-serif";
+          ctx.fillStyle = "#138808";
+          ctx.fillText("Welcome to Our Premium Community!", canvas.width / 2, 540);
+          ctx.fillText("Share this certificate and tag us in your Instagram story", canvas.width / 2, 580);
+
+          // Generation date and validity (corner text)
+          ctx.textAlign = "left";
+          ctx.font = "14px Inter, sans-serif";
+          ctx.fillStyle = "#888";
+          const today = new Date();
+          ctx.fillText(`Generated: ${today.toLocaleDateString('en-IN')}`, 40, canvas.height - 80);
+          ctx.fillText(`Valid Till: 14 August 2026`, 40, canvas.height - 60);
+
+          // Ashoka Chakra (right corner)
+          ctx.textAlign = "right";
+          ctx.font = "60px Arial";
+          ctx.fillText("⚙️", canvas.width - 80, canvas.height - 40);
+
+          // Store certificate data
+          currentCertificateData = canvas.toDataURL('image/png', 1.0);
+      }
+
+      // Preview button
+      document.getElementById("previewBtn").addEventListener("click", function() {
+          if (currentCertificateData) {
+              document.getElementById("previewImage").src = currentCertificateData;
+              document.getElementById("previewModal").classList.remove("hidden");
+          }
+      });
+
+      // Close preview
+      document.getElementById("closePreview").addEventListener("click", function() {
+          document.getElementById("previewModal").classList.add("hidden");
+      });
+
+      // Download button
+      document.getElementById("downloadBtn").addEventListener("click", function() {
+          if (currentCertificateData) {
+              const link = document.createElement("a");
+              const name = document.getElementById("name").value || "Certificate";
+              link.download = `Independence_Day_Certificate_${name.replace(/\s+/g, '_')}_2025.png`;
+              link.href = currentCertificateData;
+              link.click();
+          }
+      });
+
+      // Instagram share button
+      document.getElementById("shareInstagramBtn").addEventListener("click", function() {
+          if (currentCertificateData) {
+              // Convert to blob and try to share
+              fetch(currentCertificateData)
+                  .then(res => res.blob())
+                  .then(blob => {
+                      const file = new File([blob], "independence_certificate_2025.png", { type: "image/png" });
+
+                      if (navigator.share) {
+                          navigator.share({
+                              files: [file],
+                              title: "My Independence Day Certificate 2025",
+                              text: "Proud to be part of Crackshash Mod community! 🇮🇳 #IndependenceDay2025 #CrackshashMod"
+                          }).catch(console.error);
+                      } else {
+                          // Fallback - open Instagram web
+                          const text = encodeURIComponent("Proud to be part of Crackshash Mod community! 🇮🇳 #IndependenceDay2025 #CrackshashMod");
+                          window.open(`https://www.instagram.com/crackshash_mod?igsh=OXhzOGNibm5zeXlu`, '_blank');
+                      }
+                  })
+                  .catch(() => {
+                      // Direct link fallback
+                      window.open(`https://www.instagram.com/crackshash_mod?igsh=OXhzOGNibm5zeXlu`, '_blank');
+                  });
+          }
+      });
+
+      // Close modal on background click
+      document.getElementById("previewModal").addEventListener("click", function(e) {
+          if (e.target === this) {
+              this.classList.add("hidden");
+          }
+      });
+    </script>
+  </body>
+</html>
